@@ -3,9 +3,9 @@
   <img src="./tortoise-light.svg" alt="A pixel tortoise walking along a line" width="100%">
 </picture>
 
-# I build the tools I wish my Mac came with.
+# Hi, I'm Kevin. I make software.
 
-I'm Kevin Ariza, a senior software engineer and the maker behind [Chelone Labs](https://www.chelonelabs.xyz). I've been building software since 2019, for the web, iOS and Android.
+I'm a senior software engineer and the maker behind [Chelone Labs](https://www.chelonelabs.xyz). I've been building software since 2019, for the web, iOS and Android.
 
 I only build what resonates with me: things I use and enjoy myself. I think in systems, and I care about speed, small details and leaving your data with you.
 
