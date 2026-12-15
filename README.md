@@ -5,9 +5,9 @@
 
 # Hi, I'm Kevin. I make software.
 
-I'm a senior software engineer and the maker behind [Chelone Labs](https://www.chelonelabs.xyz). I've been building software since 2019, for the web, iOS and Android.
+I'm a software engineer and the maker behind [Chelone Labs](https://www.chelonelabs.xyz). I've been building software since 2019, for the web, iOS and Android.
 
-I only build what resonates with me: things I use and enjoy myself. I think in systems, and I care about speed, small details and leaving your data with you.
+I only build what resonates with me: things I use and enjoy myself.
 
 ### Apps
 
@@ -21,10 +21,8 @@ I only build what resonates with me: things I use and enjoy myself. I think in s
 
 - **[Flor](https://github.com/arizakevin/flor)** is an AI learning companion for kids. It runs in the browser, with no accounts, no analytics and no backend.
 
-### How I work
+### What I use
 
-React, Next.js, TypeScript and React Native for teams. Swift and SwiftUI for my own apps. Node.js and PostgreSQL on the server.
-
-I work with Claude, Cursor, OpenCode and Google Antigravity. I also wrote code for three years before ChatGPT, and the older repositories here go back to those first projects. The thinking, the taste and the responsibility are still mine.
+Swift and SwiftUI for Apple apps. TypeScript, React, Next.js and React Native for the web and mobile. Node.js and PostgreSQL on the server.
 
 [kevinariza.info](https://www.kevinariza.info) · [LinkedIn](https://www.linkedin.com/in/kevin-ariza/) · [X](https://x.com/ArizaKev) · [kevin@chelonelabs.xyz](mailto:kevin@chelonelabs.xyz)
