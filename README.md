@@ -13,7 +13,7 @@ I only build what resonates with me: things I use and enjoy myself.
 
 - **[Sitekeep](https://sitekeepapp.com)** is a sidebar for your favorite sites that sits beside Safari. Mac, iPhone and iPad.
 - **[Ocluv](https://ocluv.app)** plays sound for focus and sleep that never loops. iPhone.
-- **[OpenDBD](https://opendb-design.vercel.app)** lets you draw a database schema and export it as SQL, Mermaid, JSON or PNG.
+- **[OpenDBD](https://opendb.design)** lets you draw a database schema and export it as SQL, Mermaid, JSON or PNG.
 - **[Pyneer](https://pyneer.vercel.app)** is Python interview practice that runs real code in the browser.
 - **[SpellReach](https://spellreach.com)** helps you find the right place to post on Reddit.
 
