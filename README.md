@@ -5,7 +5,7 @@
 
 # I build the tools I wish my Mac came with.
 
-I'm Kevin Ariza, a senior frontend engineer and the maker behind [Chelone Labs](https://www.chelonelabs.xyz). I've been building software since 2019, for the web, iOS and Android.
+I'm Kevin Ariza, a senior software engineer and the maker behind [Chelone Labs](https://www.chelonelabs.xyz). I've been building software since 2019, for the web, iOS and Android.
 
 I only build what resonates with me: things I use and enjoy myself. I think in systems, and I care about speed, small details and leaving your data with you.
 
