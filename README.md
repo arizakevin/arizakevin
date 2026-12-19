@@ -24,6 +24,7 @@ Free, and the code is here. If you like one, a star helps other people find it.
 - **[ScrollFlip](https://github.com/arizakevin/scrollflip)** keeps natural scrolling on the trackpad and traditional scrolling on the mouse. Mac.
 - **[Chocolate](https://github.com/arizakevin/chocolate)** keeps your Mac awake until the work is done, even with the lid closed. Mac.
 - **[Timeglade](https://github.com/arizakevin/timeglade)** is an automatic time tracker for your projects, apps and websites. Mac.
+- **[Ocaso](https://github.com/arizakevin/ocaso)** gives every website a dark mode in Safari. Mac.
 - **[Flor](https://github.com/arizakevin/flor)** is an AI learning companion for kids. It runs in the browser, with no accounts, no analytics and no backend.
 
 You can also [sponsor me on GitHub](https://github.com/sponsors/arizakevin) or [support my work on Ko-fi](https://ko-fi.com/kevinariza).
